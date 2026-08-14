@@ -1,6 +1,4 @@
-fn main() {
-    println!("Hello, world!");
-}
+
 fn main(){
 println!("Basic of rust");
 let mut x:i32=5;
@@ -30,11 +28,35 @@ println!("{}",check);
 
 
 //loops
-
-
+let mut x=10;
+loop {
+  if x==1{
+    println!("breaking");
+    break;
+  }
+  x-=1;
+  println!("{}",x);
 }
 
+// same with while loops.
 
+// for loops
+for i in 1..10{
+    if i==2{
+        continue;
+    }
+    else{
+     println!("{}",i);
+    }
+}
+
+// for with iterator
+let names = ["Bob", "Frank", "Ferris"];
+for (k,v) in names.iter().enumerate(){
+     println!("{}{}",k,v);
+}
+
+}
 
 
 fn greater(x:i32) ->bool{
@@ -45,7 +67,7 @@ fn greater(x:i32) ->bool{
        return false;;
    }
    else{
-       return false;;
+       return false;
    }
 }
 
