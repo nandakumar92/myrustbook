@@ -5,7 +5,7 @@ fn main(){
 
     let x=other_restaurants::name();
     println!("{}",x);
-    let y:String=other_restaurants::order(String::from("pizza"));
+    let y:String=restaurants::order(String::from("pizza"));
     println!("{}",y);
 
 }
